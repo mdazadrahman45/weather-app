@@ -1,0 +1,14 @@
+.infobox{
+    text-align: center;
+}
+
+.card{
+    display: flex;
+    justify-content: center;
+    
+    
+}
+
+#para{
+font-size: 18px;
+}
