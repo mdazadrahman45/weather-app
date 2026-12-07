@@ -38,7 +38,7 @@ const  RAINY_url="https://imgs.search.brave.com/WdNiKhdmLkqPAbY31nXAo-y0t40Mu048
           <Typography variant="body2" sx={{ color: 'text.secondary'  }} component={'span'}>
            <p id="para"> Temperature = {info.temp}&deg;C</p>
            <p id="para"> Humidity    = {info.humidity}%</p>
-           <p id="para"> Min Temp    = {info.tempMin-2}&deg;C</p>
+           <p id="para"> Min Temp    = {info.tempMin-4}&deg;C</p>
            <p id="para"> Max Temp    = {info.tempMax+4}&deg;C</p>
            <p id="para"> The Weather can be described as <b>{info.weather}</b> and feelslike    = {info.feelsLike}&deg;C</p>
 
